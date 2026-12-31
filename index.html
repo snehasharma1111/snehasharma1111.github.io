@@ -1,284 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<meta name="description" content="Sneha Sharma Portfolio" />
-		<link
-			href="https://unpkg.com/aos@2.3.1/dist/aos.css"
-			rel="stylesheet"
-		/>
-		<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-		<script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
-		<link
-			href="https://fonts.googleapis.com/icon?family=Material+Icons"
-			rel="stylesheet"
-		/>
-		<link rel="stylesheet" href="css/style.css" />
-		<link rel="stylesheet" href="css/header.css" />
-		<link rel="stylesheet" href="css/hero.css" />
-		<link rel="stylesheet" href="css/about.css" />
-		<link rel="stylesheet" href="css/work.css" />
-		<link rel="stylesheet" href="css/resume.css" />
-		<link rel="stylesheet" href="css/hello.css" />
-		<link rel="stylesheet" href="css/button.css" />
-		<link rel="stylesheet" href="css/footer.css" />
-		<link
-			rel="shortcut icon"
-			href="./images/favicon.png"
-			type="image/x-icon"
-		/>
-		<meta name="theme-color" content="#34a853" />
-		<title>Sneha Sharma</title>
-	</head>
-	<body>
-		<header class="header" data-aos="fade-down">
-			<div class="header-left">
-				<div class="header-left-logo">
-					<a href="#">
-						<span class="material-icons">all_inclusive</span>
-						<span>Sneha Sharma</span>
-					</a>
-				</div>
-			</div>
-			<div class="header-right">
-				<nav class="header-right-nav">
-					<ul class="header-right-nav__ul">
-						<li class="header-right-nav__li">
-							<a href="#about" class="header-right-nav__link">
-								<span class="material-icons">info</span>
-								<span class="text">About</span>
-							</a>
-						</li>
-						<li class="header-right-nav__li">
-							<a href="#work" class="header-right-nav__link">
-								<span class="material-icons">work</span>
-								<span class="text">My Work</span>
-							</a>
-						</li>
-						<li class="header-right-nav__li">
-							<a href="#resume" class="header-right-nav__link">
-								<span class="material-icons">school</span>
-								<span class="text">My Resume</span>
-							</a>
-						</li>
-						<li class="header-right-nav__li">
-							<a href="#contact" class="header-right-nav__link">
-								<span class="material-icons">phone</span>
-								<span class="text">Contact</span>
-							</a>
-						</li>
-					</ul>
-				</nav>
-			</div>
-		</header>
-		<section
-			class="hero"
-			id="hero"
-			style="background-image: url(./images/bg.jpg)"
-		>
-			<div class="hero-person">
-				<div class="hero-person-image">
-					<img src="./images/favicon.png" alt="Sneha Sharma" />
-				</div>
-				<div class="hero-person-details">
-					<span class="hero-person-details__name">
-						Hi I'm Sneha Sharma
-					</span>
-					<span class="hero-person-details__title">
-						Frontend Developer
-					</span>
-				</div>
-			</div>
-		</section>
-		<section class="about" id="about">
-			<div class="about-container">
-				<h1 class="about-title">A Little about me</h1>
-				<div class="about-image">
-					<img src="./images/sneha.jpeg" alt="Sneha Sharma" />
-				</div>
-				<p class="about-para">
-					Hola ! My name is Sneha Sharma and I'm a web developer with
-					a passion and quite the enthusiasm for frontend development
-					and design. I'm currently a third year student at
-					<span class="about-highlight"> KIET </span>
-					in B. Tech. in
-					<span class="about-highlight">
-						Computer Science and Engineering
-					</span>
-					. I aspire to move in a direction that will allow me to
-					channel my creativity by crafting the most beautiful
-					software and engaging experiences.
-				</p>
-				<div class="about-pro">
-					<div class="about-pro-title">Self Proclamations</div>
-					<div class="about-pro-container">
-						<div class="row">
-							<div class="col-lg-33 col-md-50 col-sm-100">
-								<div class="about-pro-block">
-									<div class="about-pro-block__icon">
-										<span class="material-icons">
-											code
-										</span>
-									</div>
-									<div class="about-pro-block__title">
-										Web Developer
-									</div>
-								</div>
-							</div>
-							<div class="col-lg-33 col-md-50 col-sm-100">
-								<div class="about-pro-block">
-									<div class="about-pro-block__icon">
-										<span class="material-icons">
-											headphones
-										</span>
-									</div>
-									<div class="about-pro-block__title">
-										Music
-									</div>
-								</div>
-							</div>
-							<div class="col-lg-33 col-md-50 col-sm-100">
-								<div class="about-pro-block">
-									<div class="about-pro-block__icon">
-										<span class="material-icons">
-											nightlife
-										</span>
-									</div>
-									<div class="about-pro-block__title">
-										Dance
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-		<section class="work" id="work">
-			<h2 class="work-head">My Work</h2>
-			<div class="work-body">
-				<div class="row">
-					<div class="col-lg-50 col-md-50 col-sm-100">
-						<div class="work-card">
-							<div class="work-card-icon">
-								<img src="./images/code.svg" />
-							</div>
-							<div class="work-card-content">
-								<span class="work-card-content__head">
-									Development
-								</span>
-								<div class="work-card-content__para">
-									With a strong foundation in computer
-									science, I'm passionate about web design and
-									development. As I grow as a developer, I
-									hope to write clean, readable code that can
-									be used by others and leveraged to create
-									beautiful software.
-								</div>
-							</div>
-						</div>
-					</div>
-					<div class="col-lg-50 col-md-50 col-sm-100">
-						<div class="work-card">
-							<div class="work-card-icon">
-								<img src="./images/natraj.svg" />
-							</div>
-							<div class="work-card-content">
-								<span class="work-card-content__head">
-									Dance
-								</span>
-								<div class="work-card-content__para">
-									Lorem, ipsum dolor sit amet consectetur
-									adipisicing elit. Quaerat laboriosam
-									voluptatum maiores reprehenderit recusandae
-									nihil pariatur quas quo? Aliquid cupiditate
-									blanditiis voluptatum? Assumenda fugit
-									tenetur, ipsum doloremque dolore iste
-									deleniti minima repellat quasi rem optio!
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-		<section
-			class="resume"
-			id="resume"
-			style="background-image: url('./images/banner.jpg')"
-		>
-			<div class="resume-container">
-				<div class="resume-title">
-					<span>Check Out My Resume</span>
-				</div>
-				<div class="resume-button">
-					<a href="./resume" target="_blank">
-						<button class="btn btn-indigo">
-							Grab A Copy
-						</button>
-					</a>
-				</div>
-			</div>
-		</section>
-		<section class="hello" id="hello">
-			<div class="hello-container">
-				<div class="hello-icon">
-					<!-- <span class="material-icons">sms</span> -->
-					<img src="./images/message-mail.svg" alt="Message Mail" />
-				</div>
-				<div class="hello-head">Get in Touch</div>
-				<div class="hello-body">
-					Whether you have an idea for a project or just want to chat,
-					feel free to shoot me an email!
-				</div>
-				<div class="hello-foot">
-					<button class="hello-btn">
-						<span class="hello-btn-circle" aria-hidden="true">
-							<span class="hello-btn-icon hello-btn-arrow"></span>
-						</span>
-						<a
-							href="mailto:snehasharma9205@gmail.com"
-							class="hello-btn-text"
-							>Say Hello</a
-						>
-					</button>
-				</div>
-			</div>
-		</section>
-		<footer class="footer" id="footer">
-			<div class="footer-left">
-				<div class="footer-left-title">Sneha Sharma</div>
-				<div class="footer-left-subtitle">Frontend Developer</div>
-			</div>
-			<div class="footer-right">
-				<div class="footer-right-title">Contact Me</div>
-				<div class="footer-right-socials">
-					<a
-						href="https://www.linkedin.com/in/snehasharma1111/"
-						target="_blank"
-						rel="noreferrer"
-					>
-						<img src="images/linkedin.svg" alt="LinkedIn" />
-					</a>
-					<a
-						href="mailto:snehasharma9205@gmail.com/"
-						target="_blank"
-						rel="noreferrer"
-					>
-						<img src="images/mail.svg" alt="E Mail" />
-					</a>
-					<a
-						href="https://github.com/snehasharma1111/"
-						target="_blank"
-						rel="noreferrer"
-					>
-						<img src="images/github.svg" alt="GitHub" />
-					</a>
-				</div>
-			</div>
-		</footer>
-		<script src="./app.js"></script>
-	</body>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Sneha Sharma — Software Engineer building scalable backend systems and AI-powered developer experiences." />
+  <meta name="theme-color" content="#0b1020" />
+  <meta property="og:title" content="Sneha Sharma | Software Engineer" />
+  <meta property="og:description" content="Backend engineering, distributed systems and AI-powered workflows." />
+  <title>Sneha Sharma | Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sneha Sharma home"><span class="brand-mark">S</span><span>SNEHA SHARMA<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> SOFTWARE ENGINEER · INDIA</div>
+        <h1>Building reliable<br /><span class="gradient-text">systems &amp; AI</span><br />that make an impact.</h1>
+        <p class="hero-intro">Hi, I'm <strong>Sneha Sharma</strong> — a Software Engineer with 3+ years of experience building scalable backend services, intelligent automation, and data-driven platforms.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↗</span></a><a class="button button-ghost" href="./resume/">View resume <span>↗</span></a></div>
+        <div class="hero-links"><a href="https://www.linkedin.com/in/snehasharma1111/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/snehasharma1111/" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://leetcode.com/snehasharma1111/" target="_blank" rel="noreferrer">LeetCode ↗</a></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+        <div class="profile-frame"><img src="images/sneha.jpeg" alt="Sneha Sharma" /></div>
+        <div class="floating-card card-top"><span class="mini-icon">⌘</span><span><b>Backend</b><small>Engineering</small></span></div>
+        <div class="floating-card card-bottom"><span class="mini-icon ai-icon">✳</span><span><b>AI-powered</b><small>Workflows</small></span></div>
+        <div class="visual-caption">Curious mind. Practical builder.</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="section-kicker">01 / ABOUT</div><div class="section-heading"><h2>Engineering with<br /><span class="muted">purpose and curiosity.</span></h2><p>I enjoy turning complex engineering challenges into dependable, efficient solutions.</p></div>
+      <div class="about-grid"><div class="about-main"><p>I'm a Software Engineer at <strong>WebMD</strong>, working across backend development, AI integrations, automation, and observability. My experience spans Java and Spring Boot services, Python/FastAPI applications, asynchronous APIs, search and indexing systems, and LLM-powered developer tools.</p><p>I care about clean architecture, measurable performance improvements, and building systems that are useful in the real world. Recently, I've been especially focused on applying LLMs and retrieval workflows to simplify engineering operations.</p></div><div class="about-facts"><div><span class="fact-number">3+</span><span class="fact-label">Years in software engineering</span></div><div><span class="fact-number">400+</span><span class="fact-label">DSA problems solved</span></div><div><span class="fact-number">8.8</span><span class="fact-label">B.Tech. CGPA</span></div></div></div>
+    </section>
+
+    <section class="section-wrap skills-section" id="skills">
+      <div class="section-kicker">02 / TOOLKIT</div><div class="section-heading"><h2>Technologies I <span class="muted">work with.</span></h2><p>A practical toolkit for building backend platforms, integrations, and AI-enabled applications.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="skill-card-head"><span class="skill-symbol">{ }</span><h3>Languages</h3></div><div class="chips"><span>C / C++</span><span>Java</span><span>Python</span><span>JavaScript</span></div></article>
+        <article class="skill-card"><div class="skill-card-head"><span class="skill-symbol">⌘</span><h3>Frameworks</h3></div><div class="chips"><span>Spring Boot</span><span>Express.js</span><span>FastAPI</span><span>Node.js</span></div></article>
+        <article class="skill-card"><div class="skill-card-head"><span class="skill-symbol">▤</span><h3>Data &amp; Storage</h3></div><div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>InfluxDB</span><span>Redis</span><span>Elasticsearch</span><span>Vector DBs</span></div></article>
+        <article class="skill-card"><div class="skill-card-head"><span class="skill-symbol">✳</span><h3>AI &amp; LLM</h3></div><div class="chips"><span>RAG</span><span>MCP</span><span>Prompt Engineering</span><span>AI Agent Workflows</span><span>LLM Integrations</span></div></article>
+        <article class="skill-card"><div class="skill-card-head"><span class="skill-symbol">⌁</span><h3>Tools &amp; Observability</h3></div><div class="chips"><span>Git</span><span>GitHub</span><span>GitLab</span><span>Grafana</span><span>Prometheus</span><span>Kibana</span><span>Docker</span></div></article>
+        <article class="skill-card"><div class="skill-card-head"><span class="skill-symbol">◈</span><h3>Core CS</h3></div><div class="chips"><span>DSA</span><span>OOP</span><span>DBMS</span><span>Operating Systems</span><span>SDLC</span><span>REST APIs</span></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap experience-section" id="experience">
+      <div class="section-kicker">03 / EXPERIENCE</div><div class="section-heading"><h2>Where I've <span class="muted">made an impact.</span></h2><p>Building, improving, and operating software with a focus on meaningful outcomes.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-date">AUG 2023 — PRESENT</div><div class="timeline-content"><div class="role-line"><div><h3>Software Engineer</h3><h4>WebMD</h4></div><span class="role-tag">Full-time</span></div><ul><li>Architected an AI-powered backend service with Python, FastAPI, and an OpenAI API wrapper to automate internal support workflows, improving response efficiency by <strong>35%</strong>.</li><li>Integrated GitLab REST APIs with LLMs to analyze pipeline logs and generate troubleshooting insights, reducing manual debugging effort by <strong>80%</strong>.</li><li>Optimized Java and Spring Boot components, improving record sorting and batching performance by up to <strong>67%</strong>.</li><li>Built a Java web crawler to index database records into Elasticsearch, delivering over <strong>88% optimization</strong> versus the previous process.</li><li>Developed asynchronous REST APIs and webhook integrations across Google Chat, GitLab, and AI services; improved pipeline investigation efficiency by <strong>35%</strong>.</li><li>Introduced production monitoring with Grafana and Prometheus, improving issue detection and operational visibility by <strong>25%</strong>.</li><li>Built SEO monitoring dashboards using Google Analytics and Search Console data, supporting a <strong>20% increase in organic traffic</strong>.</li><li>Developed a Node.js WebSocket proof of concept for real-time notifications and helped resolve production incidents, reducing resolution time by <strong>30%</strong>.</li></ul><div class="experience-stack"><span>Java</span><span>Spring Boot</span><span>Python</span><span>FastAPI</span><span>LLMs</span><span>GitLab API</span><span>Grafana</span></div></div></article>
+        <article class="timeline-item"><div class="timeline-date">APR 2023 — JUL 2023</div><div class="timeline-content"><div class="role-line"><div><h3>Software Development Intern</h3><h4>Wiley Edge</h4></div><span class="role-tag">Internship</span></div><ul><li>Developed scalable RESTful APIs using Node.js and Express, supporting workflows handling over <strong>1M requests per day</strong>.</li><li>Designed asynchronous data-processing workflows to improve application responsiveness and reliability.</li><li>Enhanced Java API performance through caching, query optimization, and load balancing, reducing server load by <strong>25%</strong>.</li><li>Built modular Java backend services following clean architecture practices.</li></ul><div class="experience-stack"><span>Java</span><span>Node.js</span><span>Express</span><span>REST APIs</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap projects-section" id="projects">
+      <div class="section-kicker">04 / SELECTED WORK</div><div class="section-heading"><h2>Projects built to <span class="muted">solve real problems.</span></h2><p>A selection of backend, data, and AI-powered systems.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-featured"><div class="project-top"><span class="project-index">01 / AI + DEVOPS</span><span class="project-arrow">↗</span></div><div class="project-art art-ai"><span class="art-node node-one">GitLab</span><span class="art-node node-two">LLM</span><span class="art-node node-three">Google Chat</span><span class="art-line line-one"></span><span class="art-line line-two"></span><span class="art-center">✳</span></div><h3>AI-Powered DevOps Support Platform</h3><p>Built an AI support bot that detects GitLab pipeline links, retrieves execution logs, and generates context-aware troubleshooting summaries. Added asynchronous webhook workflows, OAuth 2.0, token refresh, retries, structured logging, health checks, and Docker-based deployment.</p><div class="project-impact">40% less manual debugging effort <span>·</span> 30% faster support response</div><div class="project-tags"><span>Python</span><span>FastAPI</span><span>LLM</span><span>GitLab API</span><span>Docker</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-index">02 / DATA ENGINEERING</span><span class="project-arrow">↗</span></div><div class="project-art art-search"><div class="search-window"><div class="search-dots">•••</div><div class="search-bar">⌕ &nbsp; indexed records</div><div class="search-row"></div><div class="search-row short"></div><div class="search-row"></div></div></div><h3>High-Performance Data Indexing &amp; Retrieval</h3><p>Developed Java and Spring Boot components for optimized sorting, batching, and database-to-Elasticsearch indexing workflows.</p><div class="project-impact">67% faster retrieval <span>·</span> 88% indexing optimization</div><div class="project-tags"><span>Java</span><span>Spring Boot</span><span>Elasticsearch</span><span>SQL</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-index">03 / AI + ANALYTICS</span><span class="project-arrow">↗</span></div><div class="project-art art-chart"><div class="chart-label">SEO PERFORMANCE</div><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="chart-baseline"></div></div><h3>AI-Powered SEO Monitoring Tool</h3><p>Created an AI-enabled SEO analytics platform with automated URL processing, RAG-based contextual analysis, event-driven data pipelines, and Grafana dashboards.</p><div class="project-impact">95% data accuracy <span>·</span> 40% faster analytics</div><div class="project-tags"><span>Node.js</span><span>Express</span><span>RAG</span><span>InfluxDB</span><span>RabbitMQ</span></div></article>
+      </div>
+      <p class="project-note">Project descriptions reflect work and contributions described in my resume.</p>
+    </section>
+
+    <section class="section-wrap achievements-section" id="achievements">
+      <div class="section-kicker">05 / RECOGNITION</div><div class="section-heading"><h2>Milestones &amp; <span class="muted">achievements.</span></h2><p>A few moments that have motivated me along the way.</p></div>
+      <div class="achievement-grid"><article><span class="achievement-icon">✦</span><div><h3>Star Performer</h3><p>Recognized at WebMD for two consecutive quarters in 2026.</p></div></article><article><span class="achievement-icon">◎</span><div><h3>Ideathon Winner</h3><p>Winner of WebMD's internal Ideathon for an innovative technology solution.</p></div></article><article><span class="achievement-icon">↗</span><div><h3>Walmart CodeHers</h3><p>Achieved a top 30 rank.</p></div></article><article><span class="achievement-icon">⌘</span><div><h3>Competitive Coding</h3><p>Solved 400+ DSA problems across LeetCode and GeeksforGeeks.</p></div></article><article><span class="achievement-icon">◇</span><div><h3>CodeKaze</h3><p>Ranked among the top 1,000 participants.</p></div></article><article><span class="achievement-icon">✧</span><div><h3>Academic Merit</h3><p>Among the top 5 scorers in the Computer Science branch.</p></div></article></div>
+    </section>
+
+    <section class="section-wrap education-section" id="education"><div class="section-kicker">06 / EDUCATION</div><div class="education-card"><div><span class="education-label">BACHELOR OF TECHNOLOGY</span><h2>Computer Science &amp; Engineering</h2><h3>KIET Group of Institutions, Ghaziabad</h3><p>August 2019 — May 2023 · Ghaziabad, India</p></div><div class="education-score"><strong>8.8</strong><span>CGPA</span></div></div></section>
+
+    <section class="contact-section" id="contact"><div class="section-wrap contact-inner"><div class="section-kicker">07 / CONTACT</div><div class="contact-copy"><span class="contact-overline">HAVE A ROLE, IDEA, OR CHALLENGE?</span><h2>Let's build<br /><span class="gradient-text">something meaningful.</span></h2><p>I'm always happy to connect about backend engineering, AI applications, and interesting opportunities.</p><a class="button button-primary" href="mailto:snehasharma9205@gmail.com">Get in touch <span>↗</span></a></div><div class="contact-details"><a href="mailto:snehasharma9205@gmail.com"><span>Email</span>snehasharma9205@gmail.com ↗</a><a href="tel:+916397509893"><span>Phone</span>+91 63975 09893 ↗</a><a href="https://www.linkedin.com/in/snehasharma1111/" target="_blank" rel="noreferrer"><span>LinkedIn</span>Connect with me ↗</a><a href="https://github.com/snehasharma1111/" target="_blank" rel="noreferrer"><span>GitHub</span>View repositories ↗</a><a href="https://leetcode.com/snehasharma1111/" target="_blank" rel="noreferrer"><span>LeetCode</span>Coding profile ↗</a></div></div></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">S</span><span>SNEHA SHARMA<span class="brand-dot">.</span></span></a><span>Designed &amp; built with care · © <span id="year"></span> Sneha Sharma</span><a href="#home">Back to top ↑</a></footer>
+</body>
 </html>
