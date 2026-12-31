@@ -1,39 +1,21 @@
-AOS.init();
-feather.replace()
+const header = document.querySelector('.site-header');
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav');
 
-const header=document.querySelector('header')
-let headHeight='7rem';
+menuToggle?.addEventListener('click', () => {
+  const isOpen = nav.classList.toggle('open');
+  menuToggle.setAttribute('aria-expanded', String(isOpen));
+});
 
-const vh=window.innerHeight/100;
+nav?.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => {
+    nav.classList.remove('open');
+    menuToggle?.setAttribute('aria-expanded', 'false');
+  });
+});
 
-header.style.transition='all 0.5s ease-in-out'
+window.addEventListener('scroll', () => {
+  header?.classList.toggle('is-scrolled', window.scrollY > 12);
+}, { passive: true });
 
-
-const varOnScroll=()=>{
-    if(window.scrollY>50*vh){
-        headHeight='5rem'
-    }
-    else{
-        headHeight='7rem'
-    }
-}
-
-document.onload=()=>{
-    header.style.height=headHeight
-}
-
-const headerOnScroll=()=>{
-    if(window.scrollY>50*vh){
-        header.style.backgroundColor='var(--black)'
-        header.style.height='5rem'
-    }
-    else{
-        header.style.backgroundColor='var(--transparent)'
-        header.style.height='7rem'
-    }
-}
-
-window.addEventListener('scroll',()=>{
-    varOnScroll()
-    headerOnScroll()
-})
+document.querySelector('#year').textContent = new Date().getFullYear();
